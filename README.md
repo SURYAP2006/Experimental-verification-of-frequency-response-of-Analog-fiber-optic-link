@@ -62,17 +62,12 @@ Fiber optic links can transmit both digital and analog signals. A fiber optic li
 
 ## Tabulation
 
-| Frequency (Hz) | Input Amplitude (Vi) | Output Amplitude (Vo) | Gain (Vo/Vi) | Gain (dB) |
-|----------------|-----------------------|------------------------|--------------|-----------|
-|                |                       |                        |              |           |
+<img width="864" height="1071" alt="image" src="https://github.com/user-attachments/assets/d41436f0-afd3-49cf-892c-6d554aa8a0b0" />
 
----
 
 ## Model Graph
-- Plot **Gain (dB)** vs. **Frequency (Hz)**.  
-- Identify the **3 dB down point** to determine bandwidth.  
+<img width="1062" height="864" alt="image" src="https://github.com/user-attachments/assets/e123ad07-06b5-4d62-baf6-1360d295ccb4" />
 
----
 
 ## Result
 The frequency response of the phototransistor detector was studied. The 3 dB bandwidth was determined from the gain vs. frequency plot for both 660nm and 950nm fiber analog links.
